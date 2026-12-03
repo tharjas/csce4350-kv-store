@@ -28,3 +28,7 @@ npm test
 
 # Run linter
 npm run lint
+```
+
+## Gradebot Results
+![Gradebot Results](gradebot_screenshot.png)
