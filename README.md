@@ -31,4 +31,4 @@ npm run lint
 ```
 
 ## Gradebot Results
-![Gradebot Results](gradebot_screenshot.png)
+![Gradebot Results](gradebot.png)
